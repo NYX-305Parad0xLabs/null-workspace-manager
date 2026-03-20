@@ -1,0 +1,36 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# SQLite and local data
+data/
+*.db
+*.sqlite
+
+# Logs
+*.log
+*.tmp
+*.bak
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node artifacts
+node_modules/
+*.tsbuildinfo
+
+# Build outputs
+build/
+dist/
+*.egg-info/
